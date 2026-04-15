@@ -1,0 +1,18 @@
+<configuration>
+
+    <root level="INFO">
+        <appender-ref ref="STDOUT"/>
+    </root>
+
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss} %-5level %logger - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Disable noisy logs -->
+    <logger name="org.apache.hc" level="ERROR"/>
+    <logger name="io.github.bonigarcia" level="ERROR"/>
+    <logger name="org.openqa.selenium" level="ERROR"/>
+
+</configuration>
