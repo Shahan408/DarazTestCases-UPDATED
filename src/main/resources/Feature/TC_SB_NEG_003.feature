@@ -1,8 +1,7 @@
-@TC03
-Feature: Duplicate Words Input
-
-  Scenario: User enters duplicate words in search
-    Given User is on Daraz Main Page
-    When User enters duplicate text in search bar
+@TC10
+Feature: Search with Special Characters
+  Scenario: User Performs search with Special Characters
+    Given User is at Daraz Main Page
+    When User enters Special Characters in search bar
     And User clicks on Search button
-    Then System should search for Single Keyword
+    Then System should not search Anything

@@ -1,5 +1,5 @@
 @TC07
-Feature: Search product without spaces
+Feature: Search product no spaces
 
   Scenario: Verify search functionality when product is entered without spaces
     Given User is on Daraz Main Page

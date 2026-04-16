@@ -26,5 +26,6 @@ public class Constants {
     public static final String SPECIAL_CHARACTERS = ConfigReader.get("special-characters");
     public static final String URL_SEARCH = ConfigReader.get("url-search");
     public static final String CHARACTER_LIMIT = ConfigReader.get("character-limit");
+    public static final String HTML_TAG = ConfigReader.get("html-tag");
 
 }
